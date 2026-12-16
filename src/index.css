@@ -95,6 +95,11 @@ input, select, textarea { font-family: inherit; font-size: inherit; }
   object-fit: cover;
   transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
+.banner-strip.banner-special img {
+  aspect-ratio: 1448 / 1086;
+  object-fit: contain;
+  background: #fff;
+}
 .banner-strip:hover {
   transform: translateY(-4px);
   box-shadow:

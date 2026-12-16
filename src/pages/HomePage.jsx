@@ -1,25 +1,25 @@
 import { motion } from "framer-motion";
 
 const EVENT_BANNER = {
-  src: "/bf-event-banner.webp",
-  alt: "Black Friday deals at The Net Store — 23 to 29 November, all mobile accessories half price",
+  src: "/End of Year Babu/7.jpg",
+  alt: "The Net Store End of Year Sale — 18 to 24 December 2026",
 };
 
 const OFFER_IMAGES = [
-  { src: "/offer-macbook-pro-16.webp", alt: "£150 off — Apple MacBook Pro 16-inch, now £299" },
-  { src: "/offer-elitedesk-800-g3-mini.webp", alt: "Half price — HP EliteDesk 800 G3 Mini business PC, now £99" },
-  { src: "/offer-imac-a1418.webp", alt: "Half price — Apple iMac A1418 all-in-one desktop, now £149" },
-  { src: "/offer-thinkpad-x380-yoga.webp", alt: "£100 off — Lenovo ThinkPad X380 Yoga 2-in-1 touchscreen, now £149" },
-  { src: "/offer-galaxy-book-ion.webp", alt: "£150 off — Samsung Galaxy Book Ion 15.6-inch, now £199" },
-  { src: "/offer-hp-800-g1-bundle.webp", alt: "£80 off — HP 800 G1 desktop bundle with 23-inch monitor, now £149.99" },
-  { src: "/offer-proone-800-g3.webp", alt: "£50 off — HP ProOne 800 G3 all-in-one PC, now £149.99" },
-  { src: "/offer-iphone-11.webp", alt: "£60 off — refurbished iPhone 11 64GB, now £89" },
-  { src: "/offer-imac-4k.webp", alt: "Half price — Apple iMac 4K Retina all-in-one, now £149" },
+  { src: "/End of Year Babu/0.jpg", alt: "End of Year Sale — Surface Book 3 offer" },
+  { src: "/End of Year Babu/1.jpg", alt: "End of Year Sale — refurbished iPhone SE offer" },
+  { src: "/End of Year Babu/2.jpg", alt: "End of Year Sale — HP 800 G1 desktop bundle offer" },
+  { src: "/End of Year Babu/3.jpg", alt: "End of Year Sale — HP ProOne 800 G3 all-in-one offer" },
+  { src: "/End of Year Babu/4.jpg", alt: "End of Year Sale — iMac A1418 offer" },
+  { src: "/End of Year Babu/5.jpg", alt: "End of Year Sale — HP EliteDesk 800 G3 mini offer" },
+  { src: "/End of Year Babu/6.jpg", alt: "End of Year Sale — custom gaming PC offer" },
+  { src: "/End of Year Babu/8.jpg", alt: "End of Year Sale — Samsung Galaxy Book Pro offer" },
+  { src: "/End of Year Babu/9.jpg", alt: "End of Year Sale — Lenovo V145 laptop offer" },
 ];
 
 const GIVEAWAY_BANNER = {
-  src: "/bf-speaker-giveaway.webp",
-  alt: "Free Prevo MS03 Bluetooth speaker for the first 20 customers spending £20 or more",
+  src: "/End of Year Babu/End-of-Year iMac M1 Sale.png",
+  alt: "End of Year iMac M1 sale — £200 off",
 };
 
 export default function HomePage() {
@@ -50,7 +50,7 @@ export default function HomePage() {
       </section>
 
       <motion.section
-        className="container banner-strip"
+        className="container banner-strip banner-special"
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.55, delay: 0.6, ease: [0.22, 1, 0.36, 1] }}
