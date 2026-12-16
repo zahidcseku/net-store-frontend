@@ -22,6 +22,11 @@ const GIVEAWAY_BANNER = {
   alt: "End of Year iMac M1 sale — £200 off",
 };
 
+const SPEAKER_BANNER = {
+  src: "/Neon End-of-Year Bluetooth Speaker Sale.png",
+  alt: "End of Year Sale — Bluetooth speaker offer",
+};
+
 export default function HomePage() {
   return (
     <>
@@ -56,6 +61,15 @@ export default function HomePage() {
         transition={{ duration: 0.55, delay: 0.6, ease: [0.22, 1, 0.36, 1] }}
       >
         <img src={GIVEAWAY_BANNER.src} alt={GIVEAWAY_BANNER.alt} loading="lazy" />
+      </motion.section>
+
+      <motion.section
+        className="container banner-strip"
+        initial={{ opacity: 0, y: 24 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.55, delay: 0.72, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <img src={SPEAKER_BANNER.src} alt={SPEAKER_BANNER.alt} loading="lazy" />
       </motion.section>
     </>
   );
